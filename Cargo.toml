@@ -1,0 +1,8 @@
+[package]
+name = "systemd-podman"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.47.1", features = ["macros", "rt"] }
+zbus_systemd = { version = "0.25701.0", features = ["systemd1"] }

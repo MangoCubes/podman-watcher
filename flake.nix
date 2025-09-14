@@ -26,7 +26,7 @@
           inherit buildInputs nativeBuildInputs;
           src = ./.;
           name = "podman-watcher";
-          cargoHash = "sha256-5mwS8ilVvyzlcfzjzN2z1qNGTkY4bpktuo9X7X+cu9s=";
+          cargoHash = "sha256-xA3Q65TwBqLhLLEhiIe/+W0fwM8TCxzIE9WJvK4vNXY=";
         };
         devShells.default = pkgs.mkShell {
           packages = (
